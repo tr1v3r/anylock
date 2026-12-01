@@ -1,5 +1,6 @@
 # Documentation
 
+- [Lease and execution-window call chains, with a downstream fencing verification scenario](call-chain.md)
 - [Usage and API lifecycle](../README.md)
 - [Explicit fencing, backend limits and API migration](fencing.md)
 - [Historical concurrency experiment](experiments/concurrency-2026-10-15/README.md)
